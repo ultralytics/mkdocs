@@ -1,6 +1,6 @@
 # Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
 
-__version__ = "0.2.6"
+__version__ = "0.2.7"
 
 from .main import MetaPlugin
 from .postprocess import postprocess_site
