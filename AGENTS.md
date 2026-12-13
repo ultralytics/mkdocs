@@ -34,7 +34,7 @@ uvx --from ultralytics-actions ultralytics-actions-format # format.yml's exact R
 uv build                                                  # sdist + wheel, as publish.yml does
 ```
 
-No test suite and no test CI. `requires-python >=3.8`; every module has `from __future__ import annotations`, so `X | Y` and `dict[...]` are fine in annotations but not in runtime expressions.
+No test suite and no test CI. `requires-python >=3.8`; every module except `plugin/__init__.py` has `from __future__ import annotations`, so `X | Y` and `dict[...]` are fine in annotations but not in runtime expressions.
 
 ## Where to look
 
