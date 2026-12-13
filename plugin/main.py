@@ -104,7 +104,7 @@ class MetaPlugin(BasePlugin):
         generate_llms_txt(
             site_dir=Path(config["site_dir"]),
             docs_dir=Path(config["docs_dir"]),
-            site_url=config.get("site_url", ""),
+            site_url=config.get("site_url") or "",
             site_name=config.get("site_name"),
             site_description=config.get("site_description"),
             nav=config.get("nav"),
